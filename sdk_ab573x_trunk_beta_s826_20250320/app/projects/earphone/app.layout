@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Debug" />
+	<File name="Output\bin\xcfg.h" open="1" top="0" tabpos="42" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1030" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\libs\api_bt.h" open="1" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4482" topLine="85" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\ab_mate\ab_mate_app.c" open="1" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="4" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="65570" topLine="1439" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_bt_dut.c" open="0" top="0" tabpos="20" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3741" topLine="98" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\bt\spp.c" open="1" top="0" tabpos="37" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1588" topLine="33" />
+		</Cursor>
+	</File>
+	<File name="plugin\multi_lang.h" open="1" top="0" tabpos="47" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="96" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\system\system.c" open="1" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6595" topLine="224" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_bt.c" open="1" top="0" tabpos="30" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="8620" topLine="607" />
+		</Cursor>
+	</File>
+	<File name="..\..\include\clib.h" open="1" top="0" tabpos="43" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2505" topLine="37" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_lowpwr.h" open="1" top="0" tabpos="39" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="272" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="Output\bin\xcfg.xm" open="1" top="0" tabpos="40" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1132" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="port\port_key.c" open="1" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4220" topLine="36" />
+		</Cursor>
+	</File>
+	<File name="..\..\bsp\bsp_i2c.c" open="1" top="0" tabpos="54" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4870" topLine="189" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\effect\music_effect.h" open="1" top="0" tabpos="52" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1518" topLine="31" />
+		</Cursor>
+	</File>
+	<File name="..\..\libs\api_usb.h" open="1" top="0" tabpos="21" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1241" topLine="5" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\gfps\gfps_util.c" open="1" top="0" tabpos="62" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="11994" topLine="440" />
+		</Cursor>
+	</File>
+	<File name="..\..\system\vbat.c" open="1" top="0" tabpos="57" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="29" />
+		</Cursor>
+	</File>
+	<File name="config.c" open="1" top="0" tabpos="29" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_aux.c" open="1" top="0" tabpos="49" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1082" topLine="12" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\warning\res_tbl.h" open="1" top="0" tabpos="60" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="794" topLine="15" />
+		</Cursor>
+	</File>
+	<File name="..\..\libs\api_cm.h" open="1" top="0" tabpos="45" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1415" topLine="1" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\audio\bsp_anc.h" open="1" top="0" tabpos="32" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="169" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_lowpwr.c" open="1" top="0" tabpos="26" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="10007" topLine="249" />
+		</Cursor>
+	</File>
+	<File name="..\..\system\system.h" open="1" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2831" topLine="90" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\tws\tws_res.c" open="0" top="0" tabpos="25" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2016" topLine="54" />
+		</Cursor>
+	</File>
+	<File name="plugin\multi_lang.c" open="1" top="0" tabpos="28" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5816" topLine="87" />
+		</Cursor>
+	</File>
+	<File name="..\..\bsp\bsp_timer.c" open="1" top="0" tabpos="58" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2422" topLine="46" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\app.h" open="1" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6895" topLine="137" />
+		</Cursor>
+	</File>
+	<File name="..\..\libs\api_key.h" open="1" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\ab_mate\ab_mate_timer.h" open="1" top="0" tabpos="51" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="240" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_charge.c" open="1" top="0" tabpos="31" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4607" topLine="170" />
+		</Cursor>
+	</File>
+	<File name="..\..\bsp\bsp_huart.c" open="1" top="0" tabpos="20" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="863" topLine="43" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\warning\res_play.h" open="1" top="0" tabpos="61" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5840" topLine="113" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\app_fota\app_fota.h" open="1" top="0" tabpos="38" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="201" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\ab_mate\ab_mate_timer.c" open="1" top="0" tabpos="46" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3589" topLine="115" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\bt\bt.c" open="1" top="0" tabpos="35" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2938" topLine="31" />
+		</Cursor>
+	</File>
+	<File name="config.h" open="1" top="0" tabpos="19" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2250" topLine="25" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func.h" open="1" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="891" topLine="15" />
+		</Cursor>
+	</File>
+	<File name="..\..\include\config_extra.h" open="1" top="0" tabpos="22" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="28279" topLine="941" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\bsp_bt.c" open="1" top="0" tabpos="25" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="11666" topLine="355" />
+		</Cursor>
+	</File>
+	<File name="message\msg_aux.c" open="1" top="0" tabpos="48" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="141" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="Output\bin\copy_tone.xm" open="1" top="0" tabpos="27" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2355" topLine="54" />
+		</Cursor>
+	</File>
+	<File name="xcfg.h" open="1" top="0" tabpos="41" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="988" topLine="10" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\key\key_scan.h" open="1" top="0" tabpos="12" split="0" active="1" splitpos="0" zoom_1="3" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="7038" topLine="197" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\ab_mate\ab_mate_profile.h" open="1" top="0" tabpos="50" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_music.c" open="1" top="0" tabpos="56" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2661" topLine="76" />
+		</Cursor>
+	</File>
+	<File name="message\msg_usbdev.c" open="1" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="240" topLine="6" />
+		</Cursor>
+	</File>
+	<File name="message\msg_music.c" open="1" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3401" topLine="85" />
+		</Cursor>
+	</File>
+	<File name="..\..\bsp\bsp_i2s.c" open="1" top="0" tabpos="55" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="334" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\libs\api.h" open="0" top="0" tabpos="22" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\warning\res_play.c" open="1" top="0" tabpos="17" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="23473" topLine="816" />
+		</Cursor>
+	</File>
+	<File name="..\..\libs\api_tws.h" open="0" top="0" tabpos="27" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5104" topLine="113" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\bsp_bt.h" open="1" top="0" tabpos="53" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1135" topLine="4" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\audio\bsp_eq.c" open="1" top="0" tabpos="33" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="12624" topLine="393" />
+		</Cursor>
+	</File>
+	<File name="message\msg_bt.c" open="1" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="3" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="10087" topLine="298" />
+		</Cursor>
+	</File>
+	<File name="..\..\bsp\bsp.h" open="0" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="684" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\include\include.h" open="1" top="0" tabpos="24" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="18" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="..\..\libs\strong_tws.c" open="0" top="0" tabpos="28" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4629" topLine="141" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\ab_mate\ab_mate_tws.c" open="1" top="0" tabpos="44" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="10072" topLine="400" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\ab_mate\ab_mate_app.h" open="1" top="0" tabpos="18" split="0" active="1" splitpos="0" zoom_1="1" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="7389" topLine="99" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_usbdev.h" open="1" top="0" tabpos="23" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="234" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="main.c" open="1" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1526" topLine="45" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func.c" open="1" top="1" tabpos="2" split="0" active="1" splitpos="0" zoom_1="4" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="18511" topLine="725" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\audio\bsp_anc.c" open="1" top="0" tabpos="34" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="13460" topLine="384" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\app_test\app_test.c" open="1" top="0" tabpos="36" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="352" topLine="9" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\key\key_scan.c" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="238" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\bluetooth\app\app_interface.c" open="1" top="0" tabpos="6" split="0" active="1" splitpos="0" zoom_1="2" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="13315" topLine="414" />
+		</Cursor>
+		<Folding>
+			<Collapse line="448" />
+			<Collapse line="457" />
+			<Collapse line="468" />
+			<Collapse line="478" />
+			<Collapse line="486" />
+			<Collapse line="528" />
+			<Collapse line="576" />
+		</Folding>
+	</File>
+	<File name="..\..\include\config_define.h" open="1" top="0" tabpos="59" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="16114" topLine="276" />
+		</Cursor>
+	</File>
+	<File name="..\..\functions\func_bt_hid.c" open="0" top="0" tabpos="19" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1382" topLine="55" />
+		</Cursor>
+	</File>
+	<File name="..\..\modules\key\pwrkey.c" open="1" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1026" topLine="18" />
+		</Cursor>
+	</File>
+</CodeBlocks_layout_file>

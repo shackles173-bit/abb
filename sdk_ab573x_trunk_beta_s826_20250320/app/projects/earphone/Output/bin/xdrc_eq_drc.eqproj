@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <appSettings>
+        <add key="FILE" value="EQ-PROJ" />
+        <add key="VERSION" value="0.1.0" />
+        <add key="ProjectName" value="XDRC" />
+        <add key="AncPanel" value="Diable" />
+        <add key="EQName_1" value="pre" />
+        <add key="EQPath_1" value="res\xdrc\pre.eq" />
+        <add key="EQName_2" value="lp" />
+        <add key="EQPath_2" value="res\xdrc\lp.eq" />
+        <add key="EQName_3" value="lp_exp" />
+        <add key="EQPath_3" value="res\xdrc\lp_exp.eq" />
+        <add key="EQName_4" value="hp" />
+        <add key="EQPath_4" value="res\xdrc\hp.eq" />
+        <add key="EQName_5" value="hp_exp" />
+        <add key="EQPath_5" value="res\xdrc\hp_exp.eq" />
+        <add key="EQName_6" value="lp_drc" />
+        <add key="EQPath_6" value="res\xdrc\lp.drc" />
+        <add key="EQName_7" value="hp_drc" />
+        <add key="EQPath_7" value="res\xdrc\hp.drc" />
+        <add key="EQName_8" value="all_drc" />
+        <add key="EQPath_8" value="res\xdrc\all.drc" />
+        <add key="EQName_9" value="" />
+        <add key="EQPath_9" value="" />
+    </appSettings>
+</configuration>
